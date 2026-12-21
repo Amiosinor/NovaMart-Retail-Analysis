@@ -23,10 +23,13 @@ The dashboard explores retail data, highlights relevant patterns and presents in
 - Presentation development
 - Team collaboration
 
+
 ## Project Files
-- `NovaMart.pbix` – Power BI dashboard file.
-- `Screenshots/` – Dashboard screenshots.
-- `Presentation/` – Project presentation slides.
+- Performance Overview – Dashboard screenshot.
+- Retail Performance – Dashboard screenshot.
+- Sales Analysis – Dashboard screenshot.
+- NovaMart Power BI – Interactive Power BI dashboard.
+- NovaMart Capstone Slide – Project presentation.
 
 ## Acknowledgement
 This collaborative project was completed as part of the Tech4Youth programme.
